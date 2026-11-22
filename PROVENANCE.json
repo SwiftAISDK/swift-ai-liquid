@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "package": "swift-ai-liquid",
+  "version": "1.0.0",
+  "releaseID": "weekly-upstream-20261122",
+  "source": {
+    "commit": "73e28c7d4106338c3030bc36700c5922aeb2ebd9",
+    "baseCommit": "73e28c7d4106338c3030bc36700c5922aeb2ebd9",
+    "workingTree": false,
+    "inputsSHA256": "5b64cfae284ecf9a081f1c08d5b5dff83915b3c57b62669a3408e51a52961cb5"
+  },
+  "dependencies": [
+    {
+      "package": "swift-ai-core",
+      "from": "1.6.0"
+    }
+  ],
+  "changes": [
+    {
+      "id": "weekly-upstream-20261122",
+      "notes": "Add Liquid Decision V4 for d1.2 and d1.2-ultra. Requests support text, structured JSON and inline image/audio evidence. Results retain typed decisions, bounding boxes and refusals, probabilities, costs, usage and raw metadata. Reviewed npm: @ai-sdk/liquid 3.0.1. Offline validation passed: node Scripts/test-packages.mjs (56 packages, 3672 owning tests and 1760 compatibility tests), generation, tooling, isolation, and version selection. The initial release translates 37 portable cases. Zod initialization and JavaScript workflow serialization are platform-specific. See Docs/Archive/WeeklyUpstreamAudit20261122.md for retained gaps. Paid provider calls were skipped.",
+      "compatibility": "Initial package release. API keys resolve at call time through LIQUID_API_KEY, explicit settings or an async credential supplier."
+    }
+  ],
+  "canonicalDirectory": "Packages/swift-ai-liquid",
+  "upstream": [
+    {
+      "name": "@ai-sdk/liquid",
+      "reviewedVersion": "3.0.1",
+      "ledgerKind": "provider",
+      "evidence": "Packages/swift-ai-liquid/Porting/map.json; Packages/swift-ai-liquid/Porting/upstream-tests.json; Liquid*UpstreamTests.swift",
+      "reviewStatus": "reviewed",
+      "archiveIntegrity": "sha512-I159VsTv+tQnbo84Hyg0ThhFdt0z8KxIUMAZUTxtlxGhNvwThW24T3GVKiPNHxegiFSBMrE7T2oFXjB2TLC1Iw==",
+      "sourceRef": "npm:@ai-sdk/liquid@3.0.1",
+      "testRef": "3dad57f204c7332178d28c3467c7311875b66a3e",
+      "testRefRelationship": "matching-release",
+      "contractFamilies": [
+        "DecisionModelV4",
+        "ProviderV4"
+      ],
+      "contractReview": "The native Decision V4 surface is compared against the published Liquid archive and matched release fixtures. The test map records native translations and the explicit Zod module initialization and Workflow serialization exclusions."
+    }
+  ],
+  "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
+  "canonicalInputs": [
+    {
+      "canonicalPath": ".github/workflows/package-check.yml",
+      "sha256": "7ff448e130f7aed96c38accdf828b6d993997ebc5317358347e9a70a649e67ca"
+    },
+    {
+      "canonicalPath": "LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-liquid/Package.swift",
+      "sha256": "27ea11d977943fe291a3be6d2c3ff502364cf47e6bacf8d75829a29d8b2fb38c"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-liquid/Porting/map.json",
+      "sha256": "c5adf7ebfbbe2bdce2d0f71d4cd108756993fa03470cd42736394030623c1197"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-liquid/README.md",
+      "sha256": "f9838547c37005384b0fc7d507a6edb068e08eac6d1c1cff555f087ed1d6e778"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-liquid/Sources/SwiftAILiquid/DecisionLiquidModel.swift",
+      "sha256": "5cc6a2635ff13f9b1b52a688758dec47a1d0ed12eb5dfe7e6a9d4e69e34db58b"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-liquid/Sources/SwiftAILiquid/LiquidDecisionInput.swift",
+      "sha256": "3320a09c0e28a12faf2490ef82d45d095e74192dcd2a9f554327af99f08a2b27"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-liquid/Sources/SwiftAILiquid/LiquidDecisionResponse.swift",
+      "sha256": "f47676cb517d8a3a48fe4142fac2ff9a3cc5f99b3f78c29894115bef66ab8443"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-liquid/Sources/SwiftAILiquid/LiquidProvider.swift",
+      "sha256": "a4c6d7920ea0c1a59272fdfb7f8d05aff3449184f4fcb99637105461e9acc7e1"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-liquid/Tests/SwiftAILiquidTests/Fixtures/decisions-box-not-found.json",
+      "sha256": "2bb450c7c11060b8e1b03e2f0958f8de002dccb00c95dc072fba806fe520d7e7"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-liquid/Tests/SwiftAILiquidTests/Fixtures/decisions.json",
+      "sha256": "bbaf331d71fc5f0644a780427999cc5a40307864245d39ff063695b462ecc353"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-liquid/Tests/SwiftAILiquidTests/LiquidProviderUpstreamTests.swift",
+      "sha256": "b85570df1ca8911d96e985ee663bf6aeb2b5e8408d6e89506ea2ed10f65ba304"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-liquid/Tests/SwiftAILiquidTests/LiquidRequestUpstreamTests.swift",
+      "sha256": "e73670a1677ba29316fdc02bbd3f3efdd688bb766fbbd90968b5ec266273ef55"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-liquid/Tests/SwiftAILiquidTests/LiquidResponseUpstreamTests.swift",
+      "sha256": "428c827b53b3f14a5ca2c42a6be5d80cb8e47c2cac9afcb4674a4108605f5494"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-liquid/Tests/SwiftAILiquidTests/LiquidTestSupport.swift",
+      "sha256": "23c94e512a996bc7a546a719b8cc434eac977293c45e1eb65987319d05c7a4e8"
+    }
+  ]
+}

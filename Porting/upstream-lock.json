@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "packages": [
+    {
+      "name": "@ai-sdk/liquid",
+      "reviewedVersion": "3.0.1",
+      "ledgerKind": "provider",
+      "evidence": "Packages/swift-ai-liquid/Porting/map.json; Packages/swift-ai-liquid/Porting/upstream-tests.json; Liquid*UpstreamTests.swift",
+      "reviewStatus": "reviewed",
+      "archiveIntegrity": "sha512-I159VsTv+tQnbo84Hyg0ThhFdt0z8KxIUMAZUTxtlxGhNvwThW24T3GVKiPNHxegiFSBMrE7T2oFXjB2TLC1Iw==",
+      "sourceRef": "npm:@ai-sdk/liquid@3.0.1",
+      "testRef": "3dad57f204c7332178d28c3467c7311875b66a3e",
+      "testRefRelationship": "matching-release",
+      "contractFamilies": [
+        "DecisionModelV4",
+        "ProviderV4"
+      ],
+      "contractReview": "The native Decision V4 surface is compared against the published Liquid archive and matched release fixtures. The test map records native translations and the explicit Zod module initialization and Workflow serialization exclusions."
+    }
+  ]
+}

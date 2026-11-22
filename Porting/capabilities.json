@@ -1,0 +1,25 @@
+[
+  {
+    "order": 63,
+    "providerID": "liquid",
+    "displayName": "Liquid AI",
+    "upstreamPackage": "@ai-sdk/liquid",
+    "factoryNames": [
+      "AIProviders.liquid",
+      "createLiquid",
+      "liquid"
+    ],
+    "capabilities": [
+      "decision"
+    ],
+    "files": false,
+    "skills": false,
+    "credentials": [
+      {
+        "env": "LIQUID_API_KEY",
+        "description": "Liquid API key. Required unless apiKey or apiKeyProvider is set in settings."
+      }
+    ],
+    "notes": "Liquid native Decision V4 handles choice, score, boolean and box questions with text, JSON, image and audio evidence. Returns full-precision probabilities, confidence, score legends, token usage and cost."
+  }
+]
