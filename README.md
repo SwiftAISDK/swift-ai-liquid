@@ -1,5 +1,5 @@
 <!-- Generated distribution; edit the canonical repository. -->
-# swift-ai-liquid 1.0.1
+# swift-ai-liquid 1.1.0
 
 Independent Swift-native port of Vercel AI SDK. Source and upstream dispositions are in PROVENANCE.json and Porting/.
 
@@ -8,7 +8,7 @@ Independent Swift-native port of Vercel AI SDK. Source and upstream dispositions
 Add this package to your SwiftPM dependencies:
 
 ```swift
-.package(url: "https://github.com/SwiftAISDK/swift-ai-liquid.git", from: "1.0.1")
+.package(url: "https://github.com/SwiftAISDK/swift-ai-liquid.git", from: "1.1.0")
 ```
 
 Products: `SwiftAILiquid`.

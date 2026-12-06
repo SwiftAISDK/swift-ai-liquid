@@ -1,44 +1,44 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-liquid",
-  "version": "1.0.1",
-  "releaseID": "weekly-upstream-20261129",
+  "version": "1.1.0",
+  "releaseID": "weekly-upstream-20261206",
   "source": {
-    "commit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
-    "baseCommit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
+    "commit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "baseCommit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
     "workingTree": false,
-    "inputsSHA256": "7b87daacc31cbe46864627971576e9bbc663756ee41617776d89e8f269e36151"
+    "inputsSHA256": "88a3578f186faee06c0e0a35568011f2f5dc3dace80922669b8772a51934a37a"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.6.0"
+      "from": "1.9.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261129",
-      "notes": "Refresh the native request identity. Published runtime bundle differences are limited to the version stamp and package metadata. Declarations and exact test snapshots are unchanged. Reviewed npm @ai-sdk/liquid 3.0.1 to 3.0.3. Offline validation passed with 56 owning packages, 3839 reported owning tests, 1761 compatibility tests and 55 tooling tests. The source audit records matching-release changes and retained coverage gaps. Paid provider calls were skipped.",
-      "compatibility": "Source-compatible request identity refresh."
+      "id": "weekly-upstream-20261206",
+      "notes": "Expose the published model capability lookup and align the native npm request identity. Upstream evidence reviewed against @ai-sdk/liquid 3.0.6.",
+      "compatibility": "Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.6.0 to 1.9.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-liquid",
   "upstream": [
     {
       "name": "@ai-sdk/liquid",
-      "reviewedVersion": "3.0.3",
+      "reviewedVersion": "3.0.6",
       "ledgerKind": "provider",
-      "evidence": "Packages/swift-ai-liquid/Porting/map.json; Packages/swift-ai-liquid/Porting/upstream-tests.json; Liquid*UpstreamTests.swift; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
+      "evidence": "Packages/swift-ai-liquid/Porting/map.json; Packages/swift-ai-liquid/Porting/upstream-tests.json; Liquid*UpstreamTests.swift; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
       "reviewStatus": "reviewed",
-      "archiveIntegrity": "sha512-37r44wzyuk2bkslgg4pOA+MPZmuWg6aeG4wGWgk+64gXkrbQe7fmcHhn1zUan622eW2G80EjwOF5nU6J9w5B4g==",
-      "sourceRef": "npm:@ai-sdk/liquid@3.0.3",
-      "testRef": "0411a13df36b20bf6c67c82c1056e99d0e48257b",
+      "archiveIntegrity": "sha512-+CPCVUA0B5rH0yuXAHEoXGNW22qMSSKTXgId1I8ykJq1JjmlNjYTcS9Ok1VktLa5/Vxg8r5LX3f/exl69vTLyQ==",
+      "sourceRef": "npm:@ai-sdk/liquid@3.0.6",
+      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "DecisionModelV4",
         "ProviderV4"
       ],
-      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
+      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -57,7 +57,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-liquid/Porting/map.json",
-      "sha256": "c5adf7ebfbbe2bdce2d0f71d4cd108756993fa03470cd42736394030623c1197"
+      "sha256": "54a6bc08dd79f2f470aa66f21ba6fc869bb735966d4bdaff5e5f79af8d8ccd9b"
     },
     {
       "canonicalPath": "Packages/swift-ai-liquid/README.md",
@@ -77,7 +77,11 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-liquid/Sources/SwiftAILiquid/LiquidProvider.swift",
-      "sha256": "f429eef471cc907046e7adea1ac8231303ab06e9fe86fb17e00395a0cf9e6cdc"
+      "sha256": "092a0a9f3a7b716952a8a08cc71cff7c5ccd6768901c6283abb71e9eb4302417"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-liquid/Sources/SwiftAILiquid/PublishedModelCapabilities.swift",
+      "sha256": "9c38c59f000539b533d46bb3c384059cf936e53255fb49e3db4a1fcc19ea2c78"
     },
     {
       "canonicalPath": "Packages/swift-ai-liquid/Tests/SwiftAILiquidTests/Fixtures/decisions-box-not-found.json",

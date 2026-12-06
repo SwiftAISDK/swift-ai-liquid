@@ -20,7 +20,8 @@
       "Sources/SwiftAILiquid/DecisionLiquidModel.swift",
       "Sources/SwiftAILiquid/LiquidDecisionInput.swift",
       "Sources/SwiftAILiquid/LiquidDecisionResponse.swift",
-      "Sources/SwiftAILiquid/LiquidProvider.swift"
+      "Sources/SwiftAILiquid/LiquidProvider.swift",
+      "Sources/SwiftAILiquid/PublishedModelCapabilities.swift"
     ],
     "tests": [
       "Tests/SwiftAILiquidTests/LiquidProviderUpstreamTests.swift",
