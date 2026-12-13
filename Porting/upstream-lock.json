@@ -3,19 +3,19 @@
   "packages": [
     {
       "name": "@ai-sdk/liquid",
-      "reviewedVersion": "3.0.6",
+      "reviewedVersion": "3.0.10",
       "ledgerKind": "provider",
-      "evidence": "Packages/swift-ai-liquid/Porting/map.json; Packages/swift-ai-liquid/Porting/upstream-tests.json; Liquid*UpstreamTests.swift; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
+      "evidence": "Packages/swift-ai-liquid/Porting/map.json; Packages/swift-ai-liquid/Porting/upstream-tests.json; Liquid*UpstreamTests.swift; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
       "reviewStatus": "reviewed",
-      "archiveIntegrity": "sha512-+CPCVUA0B5rH0yuXAHEoXGNW22qMSSKTXgId1I8ykJq1JjmlNjYTcS9Ok1VktLa5/Vxg8r5LX3f/exl69vTLyQ==",
-      "sourceRef": "npm:@ai-sdk/liquid@3.0.6",
-      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
+      "archiveIntegrity": "sha512-4rwBbTb4cAWlZbl20X7ZLr08N5gbQx2gYL0uineQW+QT0lal0LVvwbMZLyoIohBx4Askz557mbpg0gz0DAYh3w==",
+      "sourceRef": "npm:@ai-sdk/liquid@3.0.10",
+      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "DecisionModelV4",
         "ProviderV4"
       ],
-      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
+      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/liquid request identity to 3.0.10."
     }
   ]
 }
