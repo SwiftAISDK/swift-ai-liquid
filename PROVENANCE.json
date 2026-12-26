@@ -1,44 +1,44 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-liquid",
-  "version": "1.1.1",
-  "releaseID": "weekly-upstream-20261213",
+  "version": "1.1.2",
+  "releaseID": "weekly-upstream-20261226",
   "source": {
-    "commit": "3952c6803df060bf4bbf729b0908717f1228a11b",
-    "baseCommit": "3952c6803df060bf4bbf729b0908717f1228a11b",
+    "commit": "de4bb67254b318779294899983b4e5a98763f260",
+    "baseCommit": "de4bb67254b318779294899983b4e5a98763f260",
     "workingTree": false,
-    "inputsSHA256": "f7b6b85f01b82b790b836c46ecfdfcb546ac740f0ac3cef007baba4143dfd606"
+    "inputsSHA256": "424cac97e85355c293be45c1bcdd3ef6a08b370de9a384694957c29e7a03ae53"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.9.0"
+      "from": "2.0.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261213",
-      "notes": "Refresh the @ai-sdk/liquid request identity to 3.0.10.",
-      "compatibility": "The version in the provider User-Agent changes. The request body and public API are unchanged."
+      "id": "weekly-upstream-20261226",
+      "notes": "Refresh @ai-sdk/liquid request identification.",
+      "compatibility": "Retain the existing Swift model interfaces. Requires SwiftAI core 2.0.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-liquid",
   "upstream": [
     {
       "name": "@ai-sdk/liquid",
-      "reviewedVersion": "3.0.10",
+      "reviewedVersion": "3.0.17",
       "ledgerKind": "provider",
-      "evidence": "Packages/swift-ai-liquid/Porting/map.json; Packages/swift-ai-liquid/Porting/upstream-tests.json; Liquid*UpstreamTests.swift; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
-      "reviewStatus": "reviewed",
-      "archiveIntegrity": "sha512-4rwBbTb4cAWlZbl20X7ZLr08N5gbQx2gYL0uineQW+QT0lal0LVvwbMZLyoIohBx4Askz557mbpg0gz0DAYh3w==",
-      "sourceRef": "npm:@ai-sdk/liquid@3.0.10",
-      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
+      "evidence": "Packages/swift-ai-liquid/Porting/map.json and the package test suite. Matching-release comparison for 3.0.10 to 3.0.17.",
+      "reviewStatus": "imported-reviewed-with-gaps",
+      "archiveIntegrity": "sha512-6N00/VjvUuuhP4zcJYsTFADYhftv9u3aieHtjdVEICvLoKtVwnIG/IIsTkU0On5f5s36cewrjYFTJbjlLRvTaQ==",
+      "sourceRef": "npm:@ai-sdk/liquid@3.0.17",
+      "testRef": "a57710c493348f2f5f67140938910ea2d23fbfee",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "DecisionModelV4",
         "ProviderV4"
       ],
-      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/liquid request identity to 3.0.10."
+      "contractReview": "Refresh the provider identity and preserve the existing decision model behavior."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -77,7 +77,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-liquid/Sources/SwiftAILiquid/LiquidProvider.swift",
-      "sha256": "1b3aec594a87b5ce2d7fc055ef46144d3024f24bf94c2896e9b2c99005e72355"
+      "sha256": "7d3a2f7dff1914e062fd3d2ae88bbf2af9004834c018ab8009c05e7528a90ce6"
     },
     {
       "canonicalPath": "Packages/swift-ai-liquid/Sources/SwiftAILiquid/PublishedModelCapabilities.swift",
